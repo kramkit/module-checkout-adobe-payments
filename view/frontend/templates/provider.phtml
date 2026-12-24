@@ -1,0 +1,16 @@
+<?php
+/** @var \Magento\Framework\Escaper $escaper */
+?>
+<p data-paypal-status role="status"
+   data-error="<?= $escaper->escapeHtmlAttr(__('PayPal could not continue. Return to checkout to try again or choose another payment method.')) ?>"
+   data-cancel="<?= $escaper->escapeHtmlAttr(__('PayPal approval was cancelled. Select PayPal to try again.')) ?>"
+   data-finish="<?= $escaper->escapeHtmlAttr(__('Complete the required fields, then confirm your PayPal approval.')) ?>"
+   data-submit="<?= $escaper->escapeHtmlAttr(__('Confirming your PayPal approval…')) ?>">
+    <?= $escaper->escapeHtml(__('Loading PayPal…')) ?>
+</p>
+<div data-paypal-button></div>
+<input type="hidden" name="provider[order_id]" data-paypal-order value="">
+<button type="submit" data-paypal-confirm hidden><?= $escaper->escapeHtml(__('Confirm payment')) ?></button>
+<noscript>
+    <p><?= $escaper->escapeHtml(__('Enable JavaScript to approve your payment with PayPal, or return to checkout to select another payment method.')) ?></p>
+</noscript>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="KramKit\Checkout\Model\HostedMethods">
+        <arguments>
+            <argument name="guidancePaths" xsi:type="array">
+                <item name="adobe-payments" xsi:type="string">kramkit_checkout/payment_guidance/adobe_payments</item>
+            </argument>
+            <argument name="continuations" xsi:type="array">
+                <item name="adobe-payments" xsi:type="object">KramKit\CheckoutAdobePayments\Model\PayPalApproval\Proxy</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="KramKit\CheckoutAdobePayments\Model\PayPalApproval">
+        <arguments>
+            <argument name="services" xsi:type="object">Magento\PaymentServicesBase\Model\Config\Proxy</argument>
+            <argument name="config" xsi:type="object">Magento\PaymentServicesPaypal\Model\Config\Proxy</argument>
+            <argument name="sdk" xsi:type="object">Magento\PaymentServicesPaypal\Api\PaymentSdkManagementInterface\Proxy</argument>
+            <argument name="orders" xsi:type="object">Magento\PaymentServicesPaypal\Api\PaymentOrderManagementInterface\Proxy</argument>
+        </arguments>
+    </type>
+</config>

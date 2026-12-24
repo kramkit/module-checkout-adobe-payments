@@ -1,0 +1,11 @@
+#kk-provider [data-paypal-button] {
+    max-width: 24rem;
+}
+
+#kk-provider [data-paypal-status]:empty {
+    margin: 0;
+}
+
+#kk-provider [data-paypal-confirm]:not([hidden]) {
+    margin-top: .75rem;
+}
