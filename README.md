@@ -2,6 +2,14 @@
 
 Optional Adobe Payment Services PayPal Smart Button support for KramKit Checkout 0.6.2 or a later 0.6 release. The add-on uses the installed Adobe module and displays a PayPal button on a separate approval page after the shopper reviews the order.
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-adobe-payments:0.1.0-rc.1'
+```
+
 ## Requirements
 
 - KramKit Checkout 0.6.2 or a later 0.6 release and Adobe Payment Services PayPal 2.17.1 on an HTTPS storefront with synchronous order placement.
